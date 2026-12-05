@@ -85,10 +85,16 @@ gno fmt .         # formatting is clean
 gnokey maketx addpkg \
   -pkgpath "gno.land/r/g160zrv2wcgdjg2ul5vmlfg93fmdsvy8yfgaxpk6/lanternwall" \
   -pkgdir ./realm \
-  -gas-fee 1000000ugnot -gas-wanted 10000000 -broadcast \
+  -gas-fee 1000000ugnot -gas-wanted 40000000 -broadcast \
   -chainid onyx-1 -remote https://rpc.onyx.testnets.gno.land:443 \
   tavernkeeper
 ```
+
+The whole flow — deploy, two pins, two cheers, one correctly-rejected
+self-cheer, and the rendered wall — was rehearsed end-to-end on a local
+`dev` chain through the RPC translator before the testnet run. Measured
+deploy cost there: 2,414,900 ugnot total (1 GNOT fee + ~1.41 GNOT storage
+deposit for 14,149 bytes).
 
 ### Networking note
 

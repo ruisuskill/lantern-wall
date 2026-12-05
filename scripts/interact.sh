@@ -17,7 +17,7 @@ gnokey() { command gnokey --home "$KEYBASE" "$@"; }
 
 echo "== deploy the realm =="
 gnokey maketx addpkg -pkgpath "$REALM" -pkgdir ./realm \
-  $FEE -gas-wanted 10000000 -broadcast -chainid $CHAIN -remote $REMOTE \
+  $FEE -gas-wanted 40000000 -broadcast -chainid $CHAIN -remote $REMOTE \
   tavernkeeper
 
 echo "== tavernkeeper pins the first lantern =="
