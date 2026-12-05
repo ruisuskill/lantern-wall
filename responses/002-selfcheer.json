@@ -1,0 +1,34 @@
+# http_status: 200
+{
+  "jsonrpc": "2.0",
+  "id": "dca8cfggm9fgu5mm5ps0",
+  "result": {
+    "check_tx": {
+      "ResponseBase": {
+        "Error": null,
+        "Data": null,
+        "Events": null,
+        "Log": "",
+        "Info": ""
+      },
+      "GasWanted": "5000000",
+      "GasUsed": "623850"
+    },
+    "deliver_tx": {
+      "ResponseBase": {
+        "Error": {
+          "@type": "/abci.StringError",
+          "value": "lanternwall: cannot cheer your own note"
+        },
+        "Data": "",
+        "Events": null,
+        "Log": "msg:0,success:false,log:--= Error =--\nData: errors.FmtError{format:\"lanternwall: cannot cheer your own note\", args:[]interface {}(nil)}\nMsg Traces:\n    0  /gnoroot/tm2/pkg/errors/errors.go:103 - VM panic: lanternwall: cannot cheer your own note\nStacktrace:\npanic: lanternwall: cannot cheer your own note\nCheer at gno.land/r/g160zrv2wcgdjg2ul5vmlfg93fmdsvy8yfgaxpk6/lanternwall/lanternwall.gno:67\n\n\nStack Trace:\n    0  /gnoroot/tm2/pkg/errors/errors.go:88\n    1  /gnoroot/tm2/pkg/errors/errors.go:103\n    2  /gnoroot/gno.land/pkg/sdk/vm/keeper.go:1567\n    3  /gnoroot/gno.land/pkg/sdk/vm/keeper.go:1521\n    4  /usr/local/go/src/runtime/panic.go:783\n    5  /gnoroot/gnovm/pkg/gnolang/machine.go:1891\n... 26 more lines elided,events:[]",
+        "Info": "vm.version=v1.8.1-rc.1"
+      },
+      "GasWanted": "5000000",
+      "GasUsed": "1589807"
+    },
+    "hash": "nEF54qatmhInXex0QHIJfLwpoUGSwQz6m3irW1Pox6w=",
+    "height": "1651736"
+  }
+}
