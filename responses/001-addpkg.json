@@ -1,0 +1,31 @@
+# http_status: 200
+{
+  "jsonrpc": "2.0",
+  "id": "dca8agggm9fgncn16ls0",
+  "result": {
+    "check_tx": {
+      "ResponseBase": {
+        "Error": null,
+        "Data": null,
+        "Events": null,
+        "Log": "",
+        "Info": ""
+      },
+      "GasWanted": "40000000",
+      "GasUsed": "720050"
+    },
+    "deliver_tx": {
+      "ResponseBase": {
+        "Error": null,
+        "Data": "",
+        "Events": [],
+        "Log": "msg:0,success:true,log:,events:[]",
+        "Info": ""
+      },
+      "GasWanted": "40000000",
+      "GasUsed": "14570135"
+    },
+    "hash": "Ay0s+BG+8qziInsTOrK8kMkgXRKNbN2P9UCVDWEtc4M=",
+    "height": "1651694"
+  }
+}
